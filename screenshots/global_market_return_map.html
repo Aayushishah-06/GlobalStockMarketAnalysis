@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f74652a2e5ddc094455eaf018130e00d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f74652a2e5ddc094455eaf018130e00d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f74652a2e5ddc094455eaf018130e00d = L.map(
+                "map_f74652a2e5ddc094455eaf018130e00d",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6df6bf64994d013f74d3aa8b5aab6343 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6df6bf64994d013f74d3aa8b5aab6343.addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var marker_6c4a60fe2378fde26270d418124ba32a = L.marker(
+                [40.7128, -74.006],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_a91967a39b0e7e25635d24a2bc627bd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_64f42c1535329d73f064c06b9af04065 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cebfb08a539c9d3056ddea22f213ae8c = $(`<div id="html_cebfb08a539c9d3056ddea22f213ae8c" style="width: 100.0%; height: 100.0%;">USA - NYSE Composite<br>Avg Return: 0.0070%</div>`)[0];
+                popup_64f42c1535329d73f064c06b9af04065.setContent(html_cebfb08a539c9d3056ddea22f213ae8c);
+            
+        
+
+        marker_6c4a60fe2378fde26270d418124ba32a.bindPopup(popup_64f42c1535329d73f064c06b9af04065)
+        ;
+
+        
+    
+    
+            marker_6c4a60fe2378fde26270d418124ba32a.bindTooltip(
+                `<div>
+                     USA - NYSE Composite
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c4a60fe2378fde26270d418124ba32a.setIcon(icon_a91967a39b0e7e25635d24a2bc627bd3);
+            
+    
+            var marker_edf5b08c077c5aea5d9126300258ab70 = L.marker(
+                [40.758, -73.9855],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_ab6a2638da70be6dcfe2015b92af581d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a3885f686585dc9884309187564a717d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89a0c96d876f35fa8bb8ea34b2ccdc9a = $(`<div id="html_89a0c96d876f35fa8bb8ea34b2ccdc9a" style="width: 100.0%; height: 100.0%;">USA - NASDAQ<br>Avg Return: 0.0064%</div>`)[0];
+                popup_a3885f686585dc9884309187564a717d.setContent(html_89a0c96d876f35fa8bb8ea34b2ccdc9a);
+            
+        
+
+        marker_edf5b08c077c5aea5d9126300258ab70.bindPopup(popup_a3885f686585dc9884309187564a717d)
+        ;
+
+        
+    
+    
+            marker_edf5b08c077c5aea5d9126300258ab70.bindTooltip(
+                `<div>
+                     USA - NASDAQ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_edf5b08c077c5aea5d9126300258ab70.setIcon(icon_ab6a2638da70be6dcfe2015b92af581d);
+            
+    
+            var marker_c845d893aaf55df928d5ab88b2abdaaa = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_1565f309412e98b5cf83616af97aa274 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fea0b00fab10b26c7434a65599aea75b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e37aaa8500d82cad727d04d5eb5192f = $(`<div id="html_8e37aaa8500d82cad727d04d5eb5192f" style="width: 100.0%; height: 100.0%;">India - Nifty 50<br>Avg Return: -0.0560%</div>`)[0];
+                popup_fea0b00fab10b26c7434a65599aea75b.setContent(html_8e37aaa8500d82cad727d04d5eb5192f);
+            
+        
+
+        marker_c845d893aaf55df928d5ab88b2abdaaa.bindPopup(popup_fea0b00fab10b26c7434a65599aea75b)
+        ;
+
+        
+    
+    
+            marker_c845d893aaf55df928d5ab88b2abdaaa.bindTooltip(
+                `<div>
+                     India - Nifty 50
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c845d893aaf55df928d5ab88b2abdaaa.setIcon(icon_1565f309412e98b5cf83616af97aa274);
+            
+    
+            var marker_9d0b0fcd082159a6b45e1e5a6bf3907f = L.marker(
+                [35.6762, 139.6503],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_e6950f7c4971d80c295f4d106c185239 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2fea9a6f00e9d843580987d6893ada9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3aa2f8f1cf08e21d062a12af445e5eb9 = $(`<div id="html_3aa2f8f1cf08e21d062a12af445e5eb9" style="width: 100.0%; height: 100.0%;">Japan - Nikkei 225<br>Avg Return: -0.0155%</div>`)[0];
+                popup_2fea9a6f00e9d843580987d6893ada9e.setContent(html_3aa2f8f1cf08e21d062a12af445e5eb9);
+            
+        
+
+        marker_9d0b0fcd082159a6b45e1e5a6bf3907f.bindPopup(popup_2fea9a6f00e9d843580987d6893ada9e)
+        ;
+
+        
+    
+    
+            marker_9d0b0fcd082159a6b45e1e5a6bf3907f.bindTooltip(
+                `<div>
+                     Japan - Nikkei 225
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9d0b0fcd082159a6b45e1e5a6bf3907f.setIcon(icon_e6950f7c4971d80c295f4d106c185239);
+            
+    
+            var marker_77a5607e44dfa07656729056e95febd6 = L.marker(
+                [50.1109, 8.6821],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_f2d701905c29fad88cb00ec078b36205 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8c518caeb2305049676bd9fd863a48e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af25bb007581a9b48a48da0f96902cea = $(`<div id="html_af25bb007581a9b48a48da0f96902cea" style="width: 100.0%; height: 100.0%;">Germany - DAX<br>Avg Return: -0.0042%</div>`)[0];
+                popup_8c518caeb2305049676bd9fd863a48e2.setContent(html_af25bb007581a9b48a48da0f96902cea);
+            
+        
+
+        marker_77a5607e44dfa07656729056e95febd6.bindPopup(popup_8c518caeb2305049676bd9fd863a48e2)
+        ;
+
+        
+    
+    
+            marker_77a5607e44dfa07656729056e95febd6.bindTooltip(
+                `<div>
+                     Germany - DAX
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_77a5607e44dfa07656729056e95febd6.setIcon(icon_f2d701905c29fad88cb00ec078b36205);
+            
+    
+            var marker_3b82ba7bd07c33ec101c81e2d403b12d = L.marker(
+                [22.3193, 114.1694],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_1832b768a0392f7f33e3254b79f95974 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e16e45145cee3372ee09ee46eda2665 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96d74223f1fc2b920de47eefc5461e09 = $(`<div id="html_96d74223f1fc2b920de47eefc5461e09" style="width: 100.0%; height: 100.0%;">Hong Kong - Hang Seng<br>Avg Return: -0.0092%</div>`)[0];
+                popup_4e16e45145cee3372ee09ee46eda2665.setContent(html_96d74223f1fc2b920de47eefc5461e09);
+            
+        
+
+        marker_3b82ba7bd07c33ec101c81e2d403b12d.bindPopup(popup_4e16e45145cee3372ee09ee46eda2665)
+        ;
+
+        
+    
+    
+            marker_3b82ba7bd07c33ec101c81e2d403b12d.bindTooltip(
+                `<div>
+                     Hong Kong - Hang Seng
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3b82ba7bd07c33ec101c81e2d403b12d.setIcon(icon_1832b768a0392f7f33e3254b79f95974);
+            
+    
+            var marker_aa2eae15d1cae9dc048ae0a3f4536e5e = L.marker(
+                [31.2304, 121.4737],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_5b824a20ea6a87e8a3658b9311f07139 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a523cce7211119fb10d637a22225a0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b70b0e2fe47f2d99f5a070d2fe0f3df = $(`<div id="html_8b70b0e2fe47f2d99f5a070d2fe0f3df" style="width: 100.0%; height: 100.0%;">China - Shanghai Composite<br>Avg Return: 0.0739%</div>`)[0];
+                popup_8a523cce7211119fb10d637a22225a0f.setContent(html_8b70b0e2fe47f2d99f5a070d2fe0f3df);
+            
+        
+
+        marker_aa2eae15d1cae9dc048ae0a3f4536e5e.bindPopup(popup_8a523cce7211119fb10d637a22225a0f)
+        ;
+
+        
+    
+    
+            marker_aa2eae15d1cae9dc048ae0a3f4536e5e.bindTooltip(
+                `<div>
+                     China - Shanghai Composite
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aa2eae15d1cae9dc048ae0a3f4536e5e.setIcon(icon_5b824a20ea6a87e8a3658b9311f07139);
+            
+    
+            var marker_c777bb8c5c9a8fc62ba92bcbb7414d1e = L.marker(
+                [22.5431, 114.0579],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_b37063cf384d09e9c267625d445acc8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b49471c4ff6115c91deee6954f301a4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6c8aff303e5f0ab6ef920ab6ea3b271 = $(`<div id="html_f6c8aff303e5f0ab6ef920ab6ea3b271" style="width: 100.0%; height: 100.0%;">China - Shenzhen Component<br>Avg Return: 0.0657%</div>`)[0];
+                popup_b49471c4ff6115c91deee6954f301a4f.setContent(html_f6c8aff303e5f0ab6ef920ab6ea3b271);
+            
+        
+
+        marker_c777bb8c5c9a8fc62ba92bcbb7414d1e.bindPopup(popup_b49471c4ff6115c91deee6954f301a4f)
+        ;
+
+        
+    
+    
+            marker_c777bb8c5c9a8fc62ba92bcbb7414d1e.bindTooltip(
+                `<div>
+                     China - Shenzhen Component
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c777bb8c5c9a8fc62ba92bcbb7414d1e.setIcon(icon_b37063cf384d09e9c267625d445acc8b);
+            
+    
+            var marker_4d9acfdcde51e29663587751a44220e4 = L.marker(
+                [43.6532, -79.3832],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_6bc3c6b77e6e072764bef3d4957f0544 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9b76d519c5ad220b472646645ef28836 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbc0c32123bbb3fc6d04d06b5703ff01 = $(`<div id="html_bbc0c32123bbb3fc6d04d06b5703ff01" style="width: 100.0%; height: 100.0%;">Canada - TSX Composite<br>Avg Return: 0.0020%</div>`)[0];
+                popup_9b76d519c5ad220b472646645ef28836.setContent(html_bbc0c32123bbb3fc6d04d06b5703ff01);
+            
+        
+
+        marker_4d9acfdcde51e29663587751a44220e4.bindPopup(popup_9b76d519c5ad220b472646645ef28836)
+        ;
+
+        
+    
+    
+            marker_4d9acfdcde51e29663587751a44220e4.bindTooltip(
+                `<div>
+                     Canada - TSX Composite
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4d9acfdcde51e29663587751a44220e4.setIcon(icon_6bc3c6b77e6e072764bef3d4957f0544);
+            
+    
+            var marker_180150e6c28ff0c5d01e33295896a286 = L.marker(
+                [47.3769, 8.5417],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_f2f69a8cdc20c7b70d3b3a7b6e226cec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_40d835c0cac46aed1f016ad1635a3e25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c7270da515d2456872310127094efa0 = $(`<div id="html_6c7270da515d2456872310127094efa0" style="width: 100.0%; height: 100.0%;">Switzerland - SMI<br>Avg Return: 0.0099%</div>`)[0];
+                popup_40d835c0cac46aed1f016ad1635a3e25.setContent(html_6c7270da515d2456872310127094efa0);
+            
+        
+
+        marker_180150e6c28ff0c5d01e33295896a286.bindPopup(popup_40d835c0cac46aed1f016ad1635a3e25)
+        ;
+
+        
+    
+    
+            marker_180150e6c28ff0c5d01e33295896a286.bindTooltip(
+                `<div>
+                     Switzerland - SMI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_180150e6c28ff0c5d01e33295896a286.setIcon(icon_f2f69a8cdc20c7b70d3b3a7b6e226cec);
+            
+    
+            var marker_28aceff0f09e6ae6b088ec5d37a74f39 = L.marker(
+                [25.033, 121.5654],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_d83c33618bb05ed5979393e12d780d45 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aec9402f795cab881a10310204c330a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50aa9b26e5e41f645cad042d84c183f3 = $(`<div id="html_50aa9b26e5e41f645cad042d84c183f3" style="width: 100.0%; height: 100.0%;">Taiwan - TAIEX<br>Avg Return: -0.1080%</div>`)[0];
+                popup_aec9402f795cab881a10310204c330a3.setContent(html_50aa9b26e5e41f645cad042d84c183f3);
+            
+        
+
+        marker_28aceff0f09e6ae6b088ec5d37a74f39.bindPopup(popup_aec9402f795cab881a10310204c330a3)
+        ;
+
+        
+    
+    
+            marker_28aceff0f09e6ae6b088ec5d37a74f39.bindTooltip(
+                `<div>
+                     Taiwan - TAIEX
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_28aceff0f09e6ae6b088ec5d37a74f39.setIcon(icon_d83c33618bb05ed5979393e12d780d45);
+            
+    
+            var marker_132a5efebcf8703952a4c0d99461dfbc = L.marker(
+                [-26.2041, 28.0473],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_b9963f0d90a5b079d54d45b6588593bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_003b6dd5284edb2edc9d1b9369df8673 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b674c125b7e71a1e3be01d3dd6d86f3 = $(`<div id="html_3b674c125b7e71a1e3be01d3dd6d86f3" style="width: 100.0%; height: 100.0%;">South Africa - JSE Top 40<br>Avg Return: 0.0344%</div>`)[0];
+                popup_003b6dd5284edb2edc9d1b9369df8673.setContent(html_3b674c125b7e71a1e3be01d3dd6d86f3);
+            
+        
+
+        marker_132a5efebcf8703952a4c0d99461dfbc.bindPopup(popup_003b6dd5284edb2edc9d1b9369df8673)
+        ;
+
+        
+    
+    
+            marker_132a5efebcf8703952a4c0d99461dfbc.bindTooltip(
+                `<div>
+                     South Africa - JSE Top 40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_132a5efebcf8703952a4c0d99461dfbc.setIcon(icon_b9963f0d90a5b079d54d45b6588593bf);
+            
+    
+            var marker_4c1dbd42b5fb47c8ba42c82c44c33a36 = L.marker(
+                [48.8566, 2.3522],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_760d10633cb663ba27e3525b524c2318 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_769273257bc3b7b8ffdcb3f4b5c4f132 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69bf7d3653bb04ae97cb57825fab1f16 = $(`<div id="html_69bf7d3653bb04ae97cb57825fab1f16" style="width: 100.0%; height: 100.0%;">Europe - Euronext 100<br>Avg Return: -0.0110%</div>`)[0];
+                popup_769273257bc3b7b8ffdcb3f4b5c4f132.setContent(html_69bf7d3653bb04ae97cb57825fab1f16);
+            
+        
+
+        marker_4c1dbd42b5fb47c8ba42c82c44c33a36.bindPopup(popup_769273257bc3b7b8ffdcb3f4b5c4f132)
+        ;
+
+        
+    
+    
+            marker_4c1dbd42b5fb47c8ba42c82c44c33a36.bindTooltip(
+                `<div>
+                     Europe - Euronext 100
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4c1dbd42b5fb47c8ba42c82c44c33a36.setIcon(icon_760d10633cb663ba27e3525b524c2318);
+            
+    
+            var marker_a6d898229999f949d98e5809c3a9a241 = L.marker(
+                [37.5665, 126.978],
+                {
+}
+            ).addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+            var icon_951974c212f4b09aae2dcbc8ef80237e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_50defcb123c943f6231dd82837feb760 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c57b51c122cc4a4d227bf8123a985a81 = $(`<div id="html_c57b51c122cc4a4d227bf8123a985a81" style="width: 100.0%; height: 100.0%;">South Korea - KOSPI<br>Avg Return: -0.0356%</div>`)[0];
+                popup_50defcb123c943f6231dd82837feb760.setContent(html_c57b51c122cc4a4d227bf8123a985a81);
+            
+        
+
+        marker_a6d898229999f949d98e5809c3a9a241.bindPopup(popup_50defcb123c943f6231dd82837feb760)
+        ;
+
+        
+    
+    
+            marker_a6d898229999f949d98e5809c3a9a241.bindTooltip(
+                `<div>
+                     South Korea - KOSPI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a6d898229999f949d98e5809c3a9a241.setIcon(icon_951974c212f4b09aae2dcbc8ef80237e);
+            
+    
+            tile_layer_6df6bf64994d013f74d3aa8b5aab6343.addTo(map_f74652a2e5ddc094455eaf018130e00d);
+        
+    
+                marker_6c4a60fe2378fde26270d418124ba32a.setIcon(icon_a91967a39b0e7e25635d24a2bc627bd3);
+            
+    
+                marker_edf5b08c077c5aea5d9126300258ab70.setIcon(icon_ab6a2638da70be6dcfe2015b92af581d);
+            
+    
+                marker_c845d893aaf55df928d5ab88b2abdaaa.setIcon(icon_1565f309412e98b5cf83616af97aa274);
+            
+    
+                marker_9d0b0fcd082159a6b45e1e5a6bf3907f.setIcon(icon_e6950f7c4971d80c295f4d106c185239);
+            
+    
+                marker_77a5607e44dfa07656729056e95febd6.setIcon(icon_f2d701905c29fad88cb00ec078b36205);
+            
+    
+                marker_3b82ba7bd07c33ec101c81e2d403b12d.setIcon(icon_1832b768a0392f7f33e3254b79f95974);
+            
+    
+                marker_aa2eae15d1cae9dc048ae0a3f4536e5e.setIcon(icon_5b824a20ea6a87e8a3658b9311f07139);
+            
+    
+                marker_c777bb8c5c9a8fc62ba92bcbb7414d1e.setIcon(icon_b37063cf384d09e9c267625d445acc8b);
+            
+    
+                marker_4d9acfdcde51e29663587751a44220e4.setIcon(icon_6bc3c6b77e6e072764bef3d4957f0544);
+            
+    
+                marker_180150e6c28ff0c5d01e33295896a286.setIcon(icon_f2f69a8cdc20c7b70d3b3a7b6e226cec);
+            
+    
+                marker_28aceff0f09e6ae6b088ec5d37a74f39.setIcon(icon_d83c33618bb05ed5979393e12d780d45);
+            
+    
+                marker_132a5efebcf8703952a4c0d99461dfbc.setIcon(icon_b9963f0d90a5b079d54d45b6588593bf);
+            
+    
+                marker_4c1dbd42b5fb47c8ba42c82c44c33a36.setIcon(icon_760d10633cb663ba27e3525b524c2318);
+            
+    
+                marker_a6d898229999f949d98e5809c3a9a241.setIcon(icon_951974c212f4b09aae2dcbc8ef80237e);
+            
+</script>
+</html>
